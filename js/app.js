@@ -97,11 +97,36 @@ for (var b = 0; b < buttons.length; b++) {
 
 // weather for the centre (Toronto)
 function loadWeather() {
-  fetch('http://api.open-meteo.com/v1/forecast?latitude=43.65&longitude=-79.38&current=temperature_2m')
+  fetch(
+    'https://api.open-meteo.com/v1/forecast?latitude=43.65&longitude=-79.38&current=temperature_2m'
+  )
     .then(function (response) {
-      var data = response.json();
+      if (!response.ok) {
+        throw new Error(
+          'Weather request failed with status: ' + response.status
+        );
+      }
+
+      return response.json();
+    })
+    .then(function (data) {
+      if (
+        !data.current ||
+        typeof data.current.temperature_2m !== 'number'
+      ) {
+        throw new Error('Weather information is incomplete');
+      }
+
       document.getElementById('weather').innerHTML =
-        'Today at the centre: ' + data.current.temperature_2m + '&deg;C';
+        'Today at the centre: ' +
+        data.current.temperature_2m +
+        '&deg;C';
+    })
+    .catch(function (error) {
+      document.getElementById('weather').innerHTML =
+        'Weather is unavailable right now. Please try again later.';
+
+      console.error('Weather error:', error);
     });
 }
 
