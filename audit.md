@@ -10,3 +10,20 @@ Errors found in the project
 8 In app.js line 100, it straight went to fetch data before it checks the responsiveness of the api, its severity is medium and it affects the data the page should display in case of there is no connection or the API can not be reached.
 9 In app.js on line 103, it lacks one more .then function that was supposed to parse the response and feed it to the weather section, because of that the page is displaying that the weather is "loading", Its severity is high and it affects every user who wants to check the weather.
 10 In app.js after line 103 it lacks .catch stetement that will catch errors and shows message gracefully to users in case of connection failure or being unable to reach the API , instead of showing a vague or empty message. Its severity high and it will affect all users when there is a problem reaching the API.
+
+Light House results
+_____________________________________________________________________
+|Device Mobile    |            Before my fix|          After my fix |
+|Performance      |             86          |                       |
+|Accessibility    |             56          |                       |
+|Best practices   |             77          |                       |
+| SEO             |             82          |                       |
+_____________________________________________________________________
+
+_____________________________________________________________________
+|Device Desktop   |           Before my fix |          After my fix |
+|Performance      |             100         |                       |
+|Accessibility    |             56          |                       |
+|Best practices   |             77          |                       |
+| SEO             |             82          |                       |
+_____________________________________________________________________
