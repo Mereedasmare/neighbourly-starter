@@ -135,7 +135,7 @@ body {
   padding: 10px;
   margin-bottom: 12px;
   font-size: 16px;
-  border: 1px solid #dddddd;
+  border: 1px solid #000000;
 }
 
 .submit {
@@ -153,12 +153,12 @@ body {
 }
 
 #recent-list li {
-  color: #999999;
+  color: #000000;
   font-size: 14px;
 }
 
 .about-text {
-  color: #aaaaaa;
+  color: #000000;
   width: 700px;
 }
 
