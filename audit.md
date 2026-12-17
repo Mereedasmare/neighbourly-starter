@@ -4,7 +4,7 @@ Errors found in the project
 2 in index.html, line 11, I saw that the logo image lacks alternative description text. Its severity is medium and it affects users who rely on assistive technologies. 
 3 in index.html file in the head section that runs from line 4 to 7, it lacks page resposiveness tahs. Its severity is high and it affects users who rely on mobile devices. 
 4 In Index.html file in the body section I saw that it lacks proper <header> <nav> and <footer> tags. It's severity is medium and it affects the page semantics and also users who rely on assistive technologies.
-5 in the index.html part, from line 41-47, I saw that the forms lack labels. It's severity is m=high and it affects users who rely on assistive technologies.
+5 in the index.html part, from line 41-47, I saw that the forms lack labels. It's severity is high and it affects users who rely on assistive technologies.
 6 In the style.css file on lines 138, 156, and 161 there are wrong hex codes formats for the colors. Its severity is low. It affects the intended design of the page. 
 7 in app.js on line 100, it uses http over https to fetch data. Its severity is high and it affects the security of tha site and it affects all users who access the website. 
 8 In app.js line 100, it straight went to fetch data before it checks the responsiveness of the api, its severity is medium and it affects the data the page should display in case of there is no connection or the API can not be reached.
@@ -14,16 +14,16 @@ Errors found in the project
 Light House results
 _____________________________________________________________________
 |Device Mobile    |            Before my fix|          After my fix |
-|Performance      |             86          |                       |
-|Accessibility    |             56          |                       |
-|Best practices   |             77          |                       |
-| SEO             |             82          |                       |
+|Performance      |             86          |              80       |
+|Accessibility    |             56          |              91       |
+|Best practices   |             77          |              96       |
+| SEO             |             82          |              91       |
 _____________________________________________________________________
 
 _____________________________________________________________________
 |Device Desktop   |           Before my fix |          After my fix |
-|Performance      |             100         |                       |
-|Accessibility    |             56          |                       |
-|Best practices   |             77          |                       |
-| SEO             |             82          |                       |
+|Performance      |             100         |          80           |
+|Accessibility    |             56          |          91           |
+|Best practices   |             77          |          96           |
+| SEO             |             82          |           91          |
 _____________________________________________________________________

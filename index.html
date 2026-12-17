@@ -20,6 +20,24 @@
 </header>
 
 <div id="weather" class="weather">Loading weather…</div>
+<label for="weather-location">Check GTA weather</label>
+
+<select id="weather-location">
+  <option value="">Choose a location</option>
+  <option value="43.65,-79.38">Toronto</option>
+  <option value="43.59,-79.64">Mississauga</option>
+  <option value="43.73,-79.76">Brampton</option>
+  <option value="43.84,-79.54">Vaughan</option>
+  <option value="43.86,-79.34">Markham</option>
+</select>
+
+<button type="button" id="check-location-weather">
+  Check weather
+</button>
+
+<div id="location-weather-result" aria-live="polite"></div>
+
+<div id="tomorrow-result" aria-live="polite"></div>
 
 <div class="container">
   <h1>Upcoming Events</h1>
